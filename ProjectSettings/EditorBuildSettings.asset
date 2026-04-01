@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 75590dd007ea2e04fa7501380ec6a28e
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: c54a83fd0b7a93a46a3e4e88ba18562c
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: 80cf44f24a7b1a54ab2bfc77d7077807
+  - enabled: 1
+    path: Assets/Scenes/Level4 - Spin.unity
+    guid: 6e006c1ce44ace74f85e61e2d616132e
+  - enabled: 1
+    path: Assets/Scenes/Level5.unity
+    guid: b8d637a7e5140ab408d2aed0b26d589d
+  - enabled: 1
+    path: Assets/Scenes/Level6.unity
+    guid: 8155ce8c0e109cc4abdc7145b94b8ede
+  - enabled: 1
+    path: Assets/Scenes/Level7.unity
+    guid: 03cdd6cae185f5d45ae59dfc2a01d1c7
+  - enabled: 1
+    path: Assets/Scenes/Level8 - Disappear.unity
+    guid: 7e8802092c98083419abc1887dca3a0e
+  - enabled: 1
+    path: Assets/Scenes/Level9.unity
+    guid: 4b376893814087847b1115b0baa32365
+  - enabled: 1
+    path: Assets/Scenes/Level10.unity
+    guid: 7d244d5c222eb6244bbf5a5e26f5facb
+  - enabled: 1
+    path: Assets/Scenes/Level11.unity
+    guid: d5036690ccefced4596d87d72bcc55a7
+  - enabled: 1
+    path: Assets/Scenes/Level12.unity
+    guid: 41a2bbdc055cda84f90025344f967cef
+  - enabled: 1
+    path: Assets/Scenes/Level13 - Conveyor.unity
+    guid: 531f927697ad8df4cb2aa2d24c7c640a
+  - enabled: 1
+    path: Assets/Scenes/Level14.unity
+    guid: 20aac4ff291d173499a27df69fc6b789
+  - enabled: 1
+    path: Assets/Scenes/Level15.unity
+    guid: 7ce4cc42e791d1e4db9ccd2df0f6ca74
+  - enabled: 1
+    path: Assets/Scenes/Level16.unity
+    guid: 2c73a8899bd384a479566450dd279c13
+  - enabled: 1
+    path: Assets/Scenes/Level17.unity
+    guid: 8ea35093698987f43a4c01e75671de12
+  - enabled: 1
+    path: Assets/Scenes/Level18 - Pusher.unity
+    guid: afae97293cb92974caf645f8cedc34c6
+  - enabled: 1
+    path: Assets/Scenes/Level19 - Pusher 2.unity
+    guid: de842f778157e5f419d7dd562ab13947
+  - enabled: 1
+    path: Assets/Scenes/Level20 - Pusher 3.unity
+    guid: 917ff8b3cc6e9034d905c5f2dc48dcb5
+  - enabled: 1
+    path: Assets/Scenes/Level21 - Pusher 4.unity
+    guid: c3962ddb845dea54bab2d8436c6485ac
+  - enabled: 1
+    path: Assets/Scenes/Level22 - Pusher 5.unity
+    guid: deadc5fa0187b4949999e905ba0b2eb4
+  - enabled: 1
+    path: Assets/Scenes/Level23 - Teleporter.unity
+    guid: cdac32026b7c5e449b74132574a83d89
+  - enabled: 1
+    path: Assets/Scenes/Level24 - Teleporter 2.unity
+    guid: 3c5539b4a3fd93e4d8c8e3ceaf3e4e62
+  - enabled: 1
+    path: Assets/Scenes/Level25 - Teleporter 3.unity
+    guid: 95c0ff93180358d4ba9dfba190dcaa11
+  - enabled: 1
+    path: Assets/Scenes/Level26 - Teleporter 4.unity
+    guid: f89645a1e750b4946b7be97a3ce8ba58
+  - enabled: 1
+    path: Assets/Scenes/Level27 - Teleporter 5.unity
+    guid: b798889d1192ed24f9238ac50c4a18c7
+  - enabled: 1
+    path: Assets/Scenes/Level28 - Buttons.unity
+    guid: c1a28801db02ce841b1264d8a8ab93b6
+  - enabled: 1
+    path: Assets/Scenes/Level29 - Buttons 2.unity
+    guid: 46641d2a759ca8141a4ed18dd3b5b903
+  - enabled: 1
+    path: Assets/Scenes/Level30 - Buttons 3.unity
+    guid: beb1df449aa7f7e4cb60aded91d24186
+  - enabled: 1
+    path: Assets/Scenes/Level31 - Buttons 4.unity
+    guid: 4a9da5ed3b1ae6144946c72155b94550
+  - enabled: 1
+    path: Assets/Scenes/Level32 - Buttons 5.unity
+    guid: 7dc6a43eb34360749a31e08f2d615bac
+  - enabled: 1
+    path: Assets/Scenes/Level33 - Lights.unity
+    guid: c58219bc4b991b14dbf7c2783ce9346e
+  - enabled: 1
+    path: Assets/Scenes/Level34 - Lights 2.unity
+    guid: 40c5e99a397ebbb4cb0dd53fadf78bc1
+  - enabled: 1
+    path: Assets/Scenes/Level35 - Lights 3.unity
+    guid: 7cacfe0ee6ef54442942cffdd7b396af
+  - enabled: 1
+    path: Assets/Scenes/Level36 - Lights 4.unity
+    guid: fac7a03131b6b9a4bbfd2d3e1b84bc18
+  - enabled: 1
+    path: Assets/Scenes/Level37 - Lights 5.unity
+    guid: f516abaa4605dd144a3524b1c26e4bf8
+  - enabled: 1
+    path: Assets/Scenes/Level38 - Intermediate.unity
+    guid: ab4f1da5b9dde274db35dc3013b11ae0
+  - enabled: 1
+    path: Assets/Scenes/Level39 - Intermediate 2.unity
+    guid: de167e7db6e72a3438da8f1fccdee0b2
+  - enabled: 1
+    path: Assets/Scenes/Level40 - Intermediate 3.unity
+    guid: 87a2c5dcdeefc314d9bb602f8aab2ebf
+  - enabled: 1
+    path: Assets/Scenes/Level41 - Intermediate 4.unity
+    guid: 633089c1a3947b44eace872bf6932d2a
+  - enabled: 1
+    path: Assets/Scenes/Level42 - Intermediate 5.unity
+    guid: c50d17cb9ab814c4890cdfa7ee4e4d7f
+  - enabled: 1
+    path: Assets/Scenes/GameComplete.unity
+    guid: 0bc82eeef2ca3ce439a0cee4276fa81a
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: ebb96b6f15dd36141b334db228e5d6a7, type: 3}
+  m_UseUCBPForAssetBundles: 0
